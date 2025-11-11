@@ -1,9 +1,11 @@
+/*Index*/
 #nav{
     display: flex;
     flex-wrap: wrap;
     justify-content: center;
     list-style: none;
     background-color: aquamarine;
+    gap: 0.5rem
 }
 
 #vav li{
